@@ -3,7 +3,7 @@
 Status key: [x] done, [ ] to do, [owner] waiting on Sanjay (see `Docs/NEEDS.md`).
 
 ## Where we are (updated 23 Nov 2026)
-The resume is live as a one-page, ATS-friendly page with a print stylesheet and a generated PDF using self-hosted fonts. DI Solutions is listed as the current role. Bullet points are dummy content until the owner supplies real ones.
+The resume is live as a one-page, ATS-friendly page with a print stylesheet and a generated PDF using self-hosted fonts. DI Solutions is listed as the current role. Bullet points are dummy content until the owner supplies real ones. Each deploy is gated by an accessibility audit and checks the PDF.
 
 ## Done
 - [x] Astro 7 project; content in `src/data/site.ts`; SEO, favicon, social image, 404
@@ -13,7 +13,8 @@ The resume is live as a one-page, ATS-friendly page with a print stylesheet and 
 - [x] Experience with DI Solutions (Jun 2026 to now), DI Solutions internship (Dec 2025 to Jun 2026), Wappzo Infotech (Jun to Jul 2024)
 - [x] Dummy bullet points per role; no placeholder outlines on the page
 - [x] Responsive at phone, tablet and desktop widths; one A4 page with about 5% spare
-- [x] Fonts self-hosted from npm (no Google Fonts request; the PDF no longer depends on a network call); one-page fit re-verified with the real fonts (23 Nov 2026)
+- [x] Fonts self-hosted from npm; the PDF no longer depends on a network call; one-page fit re-verified with the real fonts
+- [x] **Accessibility gate** (23 Nov 2026): axe-core runs on the built page and the 404 page at phone, tablet and desktop widths before every deploy and fails the deploy on serious or critical issues (`scripts/a11y.py`). Passing
 - [x] Obsolete root files removed; docs updated
 - [x] Research: single column, standard headings, short verb-led bullets (2 to 3 per role), projects with stack and link, selectable text, consistent dates
 
@@ -26,7 +27,6 @@ The resume is live as a one-page, ATS-friendly page with a print stylesheet and 
 6. [ ] Compress the large legacy assets (`MusicApp` audio, `Gym Web` images) to shrink each deploy
 7. [ ] Remove `images/` thumbnails that only the old homepage used, once nothing references them
 8. [ ] Add the site to Google Search Console and submit `sitemap-index.xml`
-9. [ ] Accessibility audit (axe) in the deploy workflow, as in the portfolio
 
 ## Waiting on Sanjay
 See `Docs/NEEDS.md`. The main items are real bullet points, a job title, and MCA and BCA dates.
