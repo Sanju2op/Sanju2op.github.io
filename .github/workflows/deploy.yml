@@ -29,6 +29,19 @@ jobs:
           npm install
           npm run build
 
+      # axe-core against the built page at phone, tablet and desktop widths.
+      # Fails the deploy on serious or critical issues.
+      - name: Accessibility check
+        run: |
+          npm install --no-save axe-core
+          python3 -m venv .venv
+          . .venv/bin/activate
+          pip install playwright
+          playwright install --with-deps chromium
+          python3 -m http.server 4320 --directory dist &
+          sleep 2
+          python3 scripts/a11y.py http://localhost:4320
+
       # Renders the built page to dist/resume.pdf with the print stylesheet.
       # Not fatal: if it fails the site still deploys, but the Download PDF link will 404.
       - name: Make the resume PDF
