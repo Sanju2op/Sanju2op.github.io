@@ -11,6 +11,9 @@ Status: [ ] still needed, [x] received and applied.
 - [ ] Optional: 1 bullet for the DI Solutions internship (what changed when you became an employee)
 - [ ] MCA start and end months; BCA years
 - [ ] Stacks for the Upwork Clone and Keyboard Shop, so the project lines can name them
+- [ ] A real description of Watchlist Companion (what it tracks, stack). Only the name and the sign-in are known
+- [ ] Confirm the Ludo 10X and Streak Tracker one-liners (taken from their READMEs)
+- [ ] Later: give access to the live apps. Ludo 10X repo is private; Watchlist Companion needs an ID and password
 - [ ] A summary line in your own words, if the current one does not sound like you
 - [ ] Certifications or courses (optional); a section is added only if there is something to list
 - [ ] Confirm that "Gujarat, India" should stay in the header
@@ -25,5 +28,6 @@ Status: [ ] still needed, [x] received and applied.
 | DI Solutions bullets | `experience` in `src/data/site.ts` | Real bullets |
 | Wappzo Infotech bullet | `experience` in `src/data/site.ts` | A real bullet |
 | Project one-liners | `projects` in `src/data/site.ts` | Confirmed descriptions |
+| Watchlist Companion note | `projects` in `src/data/site.ts` | A real description |
 
 Keep the resume to **one A4 page**. The deploy warns if the PDF grows beyond one page.

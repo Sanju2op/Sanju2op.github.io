@@ -52,8 +52,8 @@ footer p { margin: 0; max-width: none; }
 
 @page { size: A4; margin: 12mm 15mm; }
 @media print {
-  html { font-size: 10pt; }
-  body { background: #fff; line-height: 1.4; }
+  html { font-size: 9.5pt; }
+  body { background: #fff; line-height: 1.35; }
   main { max-width: none; padding: 0; }
   .noprint, .skip { display: none !important; }
   a { color: inherit; text-decoration: none; }
@@ -62,12 +62,14 @@ footer p { margin: 0; max-width: none; }
   h1 { font-size: 28pt; }
   .role { font-size: 13pt; }
   .summary { font-size: 10.5pt; margin-top: 0.6rem; }
-  section { margin-top: 0.85rem; break-inside: avoid; }
+  section { margin-top: 0.7rem; break-inside: avoid; }
   h2 { font-size: 11pt; margin-bottom: 0.35rem; padding-bottom: 0.2rem; }
   .rows { gap: 0.3rem 0.8rem; grid-template-columns: 10.5rem 1fr; }
   .rows dt { white-space: nowrap; }
-  .projects li { margin-bottom: 0.4rem; }
-  .more { margin-top: 0.4rem; }
+  .projects li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; margin-bottom: 0.3rem; }
+  .projects li .note { order: 3; flex-basis: 100%; }
+  .projects li a { order: 2; }
+  .more { display: none; }
   .projects li, .rows > * { break-inside: avoid; }
   footer { margin-top: 1.2rem; }
 }

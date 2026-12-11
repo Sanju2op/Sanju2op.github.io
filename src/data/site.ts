@@ -21,6 +21,11 @@ export const experience = [
 ];
 
 export const projects = [
+  { title: 'Ludo 10X', note: 'Flutter Ludo game with a 1 to 10 dice mode, a Roulette mode with items, and bots. Android and web.', link: { href: 'https://ludo-10x.vercel.app', text: 'ludo-10x.vercel.app' } },
+  { title: 'Streak Tracker', note: 'Flutter habit tracker with streak counters, charts, reminders and home screen widgets. Local SQLite storage.', link: { href: 'https://streak-tracker-flutter.vercel.app', text: 'streak-tracker-flutter.vercel.app' } },
+  // DUMMY note: only the name and the sign-in are known; replace with a real description (Docs/NEEDS.md)
+  { title: 'Watchlist Companion', note: 'Watchlist web app. Sign-in required, so the live app needs an ID and password.', link: { href: 'https://watchlist-companion.vercel.app', text: 'watchlist-companion.vercel.app' } },
+  { title: 'Portfolio', note: 'Personal portfolio site built with Astro.', link: { href: 'https://sanjaylagariya.vercel.app', text: 'sanjaylagariya.vercel.app' } },
   { title: 'Testimonials Creation & Embedding System', note: 'MERN platform to collect, manage and embed customer testimonials on other sites.', link: { href: 'https://github.com/Sanju2op/major-project-mern', text: 'github.com/Sanju2op/major-project-mern' } },
   { title: 'Upwork Clone', note: 'Freelancing platform prototype for clients, freelancers and admins.', link: { href: 'https://github.com/Sanju2op/upwork_clone', text: 'github.com/Sanju2op/upwork_clone' } },
   { title: 'Keyboard Shop', note: 'E-commerce app for mechanical keyboards, with an admin area.', link: { href: 'https://github.com/Sanju2op/Sanju2op.github.io/tree/main/keyboardShopApp', text: 'github.com/Sanju2op/Sanju2op.github.io (keyboardShopApp)' } },
