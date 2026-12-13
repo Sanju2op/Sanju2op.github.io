@@ -16,11 +16,11 @@ const jsonLd = {
       <h1>{site.name}</h1>
       <p class="role">{site.role}</p>
       <ul class="contact">
-        <li>{site.location}</li>
-        <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
-        <li><a href={site.portfolio.href}>{site.portfolio.text}</a></li>
-        <li><a href={site.github.href}>{site.github.text}</a></li>
-        <li><a href={site.linkedin.href}>{site.linkedin.text}</a></li>
+        <li><span class="contact-label">Location</span><span>{site.location}</span></li>
+        <li><span class="contact-label">Email</span><a href={`mailto:${site.email}`}>{site.email}</a></li>
+        <li><span class="contact-label">Portfolio</span><a href={site.portfolio.href}>{site.portfolio.text}</a></li>
+        <li><span class="contact-label">GitHub</span><a href={site.github.href}>{site.github.text}</a></li>
+        <li><span class="contact-label">LinkedIn</span><a href={site.linkedin.href}>{site.linkedin.text}</a></li>
       </ul>
       <a class="pdf noprint" href="/resume.pdf" download>Download PDF</a>
     </header>

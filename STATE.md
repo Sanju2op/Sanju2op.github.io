@@ -8,18 +8,11 @@ The resume is live and deploying (one A4 page, self-hosted fonts, generated PDF,
 ### Done (Dec 2026)
 - Added four live-app projects to `projects` in `src/data/site.ts`: Ludo 10X (ludo-10x.vercel.app), Streak Tracker (streakdeck.vercel.app, renamed from streak-tracker-flutter.vercel.app), Watchlist Companion (watchlist-companion.vercel.app, login needed), Portfolio (sanjaylagariya.vercel.app). Descriptions come from the READMEs; the Watchlist Companion one is DUMMY (only the name and the sign-in are known) and is tracked in `Docs/NEEDS.md`.
 - Seven projects overflowed to two pages, so the print stylesheet is tighter: 9.5pt, line height 1.35, project title and link on one line, the "Case studies" line hidden in print. Checked locally: 1 page, about 6.8% spare, `scripts/a11y.py` passed.
+- Reworked the header contact links into a labeled three-column desktop grid and one-column phone layout. Print hides the labels and keeps the links flowing in one row.
 
 ### Next, in order
 1. **Portfolio** (`Sanju2op/my-portfolio`, Astro, https://sanjaylagariya.vercel.app): done, see that repo's `STATE.md`.
-2. **Fix the contact block in the header.** The owner flagged it as bad: on screen the five items (location, email, portfolio, GitHub, LinkedIn) wrap into two ragged rows with heavy clay underlines.
-
-### Design for the contact block fix
-- Screen, 34 rem and wider: a tidy grid of 3 equal columns; each item has a small label in the soft colour ("Location", "Email", "Portfolio", "GitHub", "LinkedIn") above its value. Row 1: Location, Email, Portfolio. Row 2: GitHub, LinkedIn.
-- Links in the ink colour (`--fg`) with a thin (1 px) accent underline; accent background on hover. Not clay text.
-- Phone: one column.
-- Print: hide the labels and keep one flowing line as today, so the resume still fits one A4 page (re-render the PDF and check the page count after the change).
-- Files: `src/pages/index.astro` (the `.contact` list markup) and `src/styles/global.css`.
-- Then run `scripts/a11y.py` locally (needs `npm install --no-save axe-core` and Playwright) and push.
+2. **Resume content** still needs owner confirmation: job details, education dates, and project descriptions/stacks (see `Docs/NEEDS.md`).
 
 ## Check deploys (small command)
 ```
