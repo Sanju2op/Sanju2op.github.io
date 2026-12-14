@@ -22,6 +22,7 @@ export const experience = [
   { when: 'Jun to Jul 2024', title: 'Intern, Wappzo Infotech', bullets: ['Built responsive pages with HTML, CSS, JavaScript and Bootstrap.'] },
 ];
 
+// Projects print in this order. To add one, see Docs/ADD-PROJECT.md (once an AI project is live, put it first).
 export const projects = [
   { title: 'Streak Deck', note: 'Flutter habit tracker with streak counters, charts and reminders. Built with AI agents from markdown plans.', link: { href: 'https://streakdeck.vercel.app', text: 'streakdeck.vercel.app' } },
   { title: 'Ludo 10X', note: 'Flutter Ludo game with a 1 to 10 dice mode, a Roulette mode with items, and bots. Android and web.', link: { href: 'https://ludo-10x.vercel.app', text: 'ludo-10x.vercel.app' } },
@@ -30,14 +31,15 @@ export const projects = [
   { title: 'Testimonials Creation & Embedding System', note: 'MERN platform to collect, manage and embed customer testimonials on other sites.', link: { href: 'https://github.com/Sanju2op/major-project-mern', text: 'github.com/Sanju2op/major-project-mern' } },
 ];
 
+// Do not list RAG, LangChain, LangGraph, vector databases or evals until a live project of the owner uses them.
 export const skills: [string, string][] = [
   ['Front end', 'React, Next.js, Flutter, Bootstrap, Tailwind CSS'],
   ['Back end', 'Node.js, Express'],
   ['Databases', 'MongoDB, MySQL'],
-  ['Languages', 'JavaScript, TypeScript, Java, Dart'],
-  ['Tools', 'Git, GitHub'],
+  ['Languages', 'JavaScript, TypeScript, Java, Dart, SQL'],
+  ['Tools', 'Git, GitHub, Vercel, Linux and hosting (basics)'],
   ['AI agents', 'Claude Code (primary), Codex, Antigravity'],
-  ['AI methods', 'Superpowers skills, spec and plan files in markdown, step-by-step execution, review and testing'],
+  ['AI methods', 'Superpowers skills, MCP, spec and plan files in markdown, step-by-step execution, review and testing'],
 ];
 
 export const education = [

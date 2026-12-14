@@ -9,10 +9,15 @@ The resume is live on `main` (one A4 page, self-hosted fonts, generated PDF, axe
 - On `main`: four live-app projects added; print stylesheet tightened; contact block grid (owner commit `39da9d2`); PDF link versioned per build (`/resume.pdf?v=<build time>`, download name `Sanjay-Lagariya-Resume.pdf`) so browsers and the CDN never serve a stale PDF (`02a9759`).
 - On branch `ai-positioning` (checked: build ok, axe passed, PDF is 1 page with about 7% spare):
   - New summary (agentic AI workflows), five DI Solutions bullets (owner-supplied), meta description.
-  - Projects, in order: Streak Deck, Ludo 10X, Watchlist Companion, Testimonials Creation & Embedding System. Portfolio, Upwork Clone and Keyboard Shop removed.
-  - Skills: Flutter, TypeScript and Dart added; two new rows, "AI agents" and "AI methods", hold the AI workflow block.
+  - Projects, in order: Streak Deck, Ludo 10X, Watchlist Companion, Testimonials Creation & Embedding System (its description is unchanged; no AI features are built yet). Portfolio, Upwork Clone and Keyboard Shop removed.
+  - Skills: Flutter, TypeScript, Dart and SQL added; Tools now reads Git, GitHub, Vercel, Linux and hosting (basics); two rows, "AI agents" and "AI methods" (which includes MCP), hold the AI workflow block.
   - Print spacing tightened again (line height 1.3, smaller section gaps) to keep one page.
   - Watchlist Companion line carries the owner's demo login (visible in the page and the PDF; the repo is public, which the owner accepted).
+  - `Docs/ADD-PROJECT.md`: how to add a new project (one entry in `src/data/site.ts`) and the rule that a live AI project goes first.
+
+### Rules from the owner (14 Dec 2026)
+- Do not list RAG, LangChain, LangGraph, vector databases or evals anywhere until a live project of the owner uses them.
+- Once an AI project is live, show it first on both sites.
 
 ### Placeholders (tracked in `Docs/NEEDS.md`)
 - Watchlist Companion description is DUMMY: only the name and the demo login are known. Needs: what it tracks, its stack.
