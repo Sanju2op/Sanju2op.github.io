@@ -9,6 +9,8 @@ export const site = {
   linkedin: { href: 'https://linkedin.com/in/sanjay-lagariya', text: 'linkedin.com/in/sanjay-lagariya' },
   portfolio: { href: 'https://sanjaylagariya.vercel.app', text: 'sanjaylagariya.vercel.app' },
   summary: 'Full-stack developer who builds web apps from the React screens to the Node and Express code and the database behind them. Works with JavaScript, React, Next.js, Node.js, MongoDB and MySQL.',
+  // changes on every build, so the PDF link is never served from a stale browser or CDN cache
+  pdfVersion: new Date().toISOString().replace(/\D/g, '').slice(0, 14),
   // set at build time, so it is correct after every deploy
   lastUpdated: new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata' }),
 };

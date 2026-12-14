@@ -22,7 +22,7 @@ const jsonLd = {
         <li><span class="contact-label">GitHub</span><a href={site.github.href}>{site.github.text}</a></li>
         <li><span class="contact-label">LinkedIn</span><a href={site.linkedin.href}>{site.linkedin.text}</a></li>
       </ul>
-      <a class="pdf noprint" href="/resume.pdf" download>Download PDF</a>
+      <a class="pdf noprint" href={`/resume.pdf?v=${site.pdfVersion}`} download="Sanjay-Lagariya-Resume.pdf">Download PDF</a>
     </header>
 
     <section aria-labelledby="summary"><h2 id="summary">Summary</h2><p class="summary" style="margin-top:0">{site.summary}</p></section>
