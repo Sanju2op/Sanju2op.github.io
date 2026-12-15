@@ -22,12 +22,11 @@ export const experience = [
   { when: 'Jun to Jul 2024', title: 'Intern, Wappzo Infotech', bullets: ['Built responsive pages with HTML, CSS, JavaScript and Bootstrap.'] },
 ];
 
-// Projects print in this order. To add one, see Docs/ADD-PROJECT.md (once an AI project is live, put it first).
+// Projects print in this order: best first, least recently updated last. To add one, see Docs/ADD-PROJECT.md (once an AI project is live, put it first).
 export const projects = [
-  { title: 'Streak Deck', note: 'Flutter habit tracker with streak counters, charts and reminders. Built with AI agents from markdown plans.', link: { href: 'https://streakdeck.vercel.app', text: 'streakdeck.vercel.app' } },
+  { title: 'Watchlist Companion', note: 'Watchlist app with episode tracking and an MCP server so Claude can run it. Demo login: demo@example.com / Watchlist-Demo-2026', link: { href: 'https://watchlist-companion.vercel.app', text: 'watchlist-companion.vercel.app' } },
   { title: 'Ludo 10X', note: 'Flutter Ludo game with a 1 to 10 dice mode, a Roulette mode with items, and bots. Android and web.', link: { href: 'https://ludo-10x.vercel.app', text: 'ludo-10x.vercel.app' } },
-  // DUMMY note: only the name and the demo login are known; replace with a real description (Docs/NEEDS.md)
-  { title: 'Watchlist Companion', note: 'Watchlist web app with a sign-in. Demo login: demo@example.com / Watchlist-Demo-2026', link: { href: 'https://watchlist-companion.vercel.app', text: 'watchlist-companion.vercel.app' } },
+  { title: 'Streak Deck', note: 'Flutter habit tracker with streak counters, charts and reminders. Built with AI agents from markdown plans.', link: { href: 'https://streakdeck.vercel.app', text: 'streakdeck.vercel.app' } },
   { title: 'Testimonials Creation & Embedding System', note: 'MERN platform to collect, manage and embed customer testimonials on other sites.', link: { href: 'https://github.com/Sanju2op/major-project-mern', text: 'github.com/Sanju2op/major-project-mern' } },
 ];
 

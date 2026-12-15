@@ -3,30 +3,27 @@
 The repo is the memory; the chat is disposable. Read this file first in any new session.
 
 ## Resume point
-The resume is live on `main` (one A4 page, self-hosted fonts, generated PDF, axe audit gate). The AI-positioning update was applied to `main` on 14 Dec 2026 (the same files were first built and checked on the branch `ai-positioning`; the branch is now redundant and can be deleted on GitHub). **First action next session: confirm the Pages deploy is green and that the live PDF shows the new content (open it in a private tab).**
+The resume is live on `main` (one A4 page, self-hosted fonts, generated PDF, axe audit gate). **First action next session: confirm the Pages deploy is green and that the live PDF shows the newest content (open it in a private tab).** The branch `ai-positioning` is redundant; delete it on GitHub.
 
 ### Done (Dec 2026)
-- Four live-app projects added; print stylesheet tightened; contact block grid (owner commit `39da9d2`); PDF link versioned per build (`/resume.pdf?v=<build time>`, download name `Sanjay-Lagariya-Resume.pdf`) so browsers and the CDN never serve a stale PDF (`02a9759`).
-- AI-positioning content (checked: build ok, axe passed, PDF is 1 page with about 7% spare):
-  - New summary (agentic AI workflows), five DI Solutions bullets (owner-supplied), meta description.
-  - Projects, in order: Streak Deck, Ludo 10X, Watchlist Companion, Testimonials Creation & Embedding System (its description is unchanged; no AI features are built yet). Portfolio, Upwork Clone and Keyboard Shop removed.
-  - Skills: Flutter, TypeScript, Dart and SQL added; Tools now reads Git, GitHub, Vercel, Linux and hosting (basics); two rows, "AI agents" and "AI methods" (which includes MCP), hold the AI workflow block.
-  - Print spacing tightened again (line height 1.3, smaller section gaps) to keep one page.
-  - Watchlist Companion line carries the owner's demo login (visible in the page and the PDF; the repo is public, which the owner accepted).
-  - `Docs/ADD-PROJECT.md`: how to add a new project (one entry in `src/data/site.ts`) and the rule that a live AI project goes first.
+- PDF link versioned per build (`/resume.pdf?v=<build time>`, download name `Sanjay-Lagariya-Resume.pdf`) so browsers and the CDN never serve a stale PDF.
+- AI-positioning content: new summary, five DI Solutions bullets (owner-supplied), AI workflow skills (rows "AI agents" and "AI methods", which includes MCP), TypeScript, Dart, SQL, Flutter, Vercel, Linux and hosting (basics) added, meta description.
+- Projects, best first and least recently updated last: Watchlist Companion, Ludo 10X, Streak Deck, Testimonials Creation & Embedding System (description unchanged; no AI features built yet). Portfolio, Upwork Clone and Keyboard Shop are not on the resume.
+- Watchlist Companion line has a real description and the owner's demo login (visible in the page and the PDF; the repo is public, which the owner accepted).
+- Print stylesheet tightened to keep one page (9.5pt, line height 1.3, project title and link on one line). Last check: 1 page, axe passed.
+- `Docs/ADD-PROJECT.md`: how to add a project (one entry in `src/data/site.ts`).
 
 ### Rules from the owner (14 Dec 2026)
-- Do not list RAG, LangChain, LangGraph, vector databases or evals anywhere until a live project of the owner uses them.
+- No RAG, LangChain, LangGraph, vector databases or evals until a live project of the owner uses them.
 - Once an AI project is live, show it first on both sites.
 
 ### Placeholders (tracked in `Docs/NEEDS.md`)
-- Watchlist Companion description is DUMMY: only the name and the demo login are known. Needs: what it tracks, its stack.
-- Wappzo bullet is still the earlier placeholder; the DI Solutions internship has no bullets.
-- Job title, MCA/BCA dates, project stacks for Testimonials.
+- Wappzo bullet (earlier placeholder); the DI Solutions internship has no bullets.
+- Job title, MCA/BCA dates, Testimonials stack.
 
 ### Next, in order
-1. Confirm the deploy and the live PDF (above).
-2. Replace the placeholders above when the owner supplies them.
+1. Confirm the deploy and the live PDF.
+2. Replace the placeholders when the owner supplies them.
 3. Keyword pass for recruiters (React, Next.js, Node.js, TypeScript, REST APIs, MySQL, Git, Flutter), only where true.
 4. Portfolio: see `Sanju2op/my-portfolio` (`STATE.md`).
 
@@ -50,4 +47,4 @@ EOF
 - If a command was cut off, assume stale state (stopped servers, half-built `dist/`). Start from a fresh clone of `main`.
 - Start any test server and run the checks in the same command (servers do not survive between commands).
 - The repo is large: use `git clone --depth 1 --filter=blob:none --sparse`, then `git sparse-checkout set src scripts Docs .github public`; never run `git grep` on it.
-- The connector's pull request form does not show in the chat; to merge a branch, push the files to `main` directly or merge on github.com.
+- The connector's pull request form does not show in the chat; push files to `main` directly.
